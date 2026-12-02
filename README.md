@@ -319,6 +319,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [The 2021 Marketing Tech Stack](https://www.intercom.com/blog/the-ultimate-marketing-technology-stack) - Recommended stack from Intercom
 - [MarTech Base](http://martechbase.com/) - Resource for building stacks and seeing who's using what
 - [StackScan](https://www.stackscan.com) - See the tech stack behind any website, or find the companies using a given marketing tool
+- [Shopify Store Products, Pricing & Apps Analyzer](https://apify.com/outstanding_people_bgp/shopify-store-products-apps-analyzer) - Analyze any public Shopify store's 69+ marketing/ecommerce apps, theme, pricing/discount KPIs, and product catalog without proxies.
 - [Build Your DXP](https://buildyourdxp.com) - Community durated list of API-first tools for Martech stacks
 - [What's your Marketing Stack?](https://www.reddit.com/r/marketing/comments/55myuq/whats_your_complete_marketing_stack/)
 - [Marketing Integrations: The Challenge of Getting Your Marketing Tech Stack to Play Nice](https://cxl.com/blog/marketing-integrations/)
