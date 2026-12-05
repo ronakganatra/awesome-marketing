@@ -146,6 +146,8 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [How to Scale Outbound Marketing](https://medium.com/demand-karma/how-to-scale-outbound-marketing-your-three-phase-map-4811e38473cf)
 - [A lesson from a DTC marketer to a B2B marketer](https://michaellorenzos.com/p/a-lesson-from-a-dtc-marketer-to-a)
 
+- [iROAS Calculator](https://marketingtriangulation.com/tools/iroas-calculator) - Free calculator for incremental ROAS from a holdout test, with the break-even iROAS for your margin
+
 
 # Podcasts
 
