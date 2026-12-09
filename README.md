@@ -283,6 +283,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 # Teams, Leadership, and Management
 
 - [The playbook for hiring the right marketer at the right time for your startup](https://review.firstround.com/the-playbook-for-hiring-the-right-marketer-at-the-right-time-for-your-startup)
+- [How to scope a freelance marketing retainer](https://digitalscholar.in/blog/freelance-digital-marketing-rates-in-india/#retainer-build-up) - Worked example for an Indian small business that prices deliverables, reporting time, and scope changes separately.
 - [The Startup Org Chart from Founding to IPO](https://theorg.com/insights/the-startup-org-chart-from-founding-to-ipo)
 - [Leaders Whose Time Has Passed](https://staysaasy.com/management/2021/08/06/Transient-Executives.html)
 - [Your Marketing Org is Slow. Here’s a Framework to Move Faster](https://review.firstround.com/your-marketing-org-is-slow-heres-a-framework-to-move-faster)
