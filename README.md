@@ -201,6 +201,8 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [There Are Four Kinds of Keyword Research; Make Sure You’re Doing the Right One(s)](https://sparktoro.com/blog/there-are-four-kinds-of-keyword-research-make-sure-youre-doing-the-right-ones/)
 - [Free Backlink Sources](https://github.com/sherotree/free-backlink-sources) - Curated list of 75+ free/freemium product launch directories and backlink sources (quality tier + DR) maintained by [@sherotree](https://github.com/sherotree). Interactive version on [UWarp](https://www.uwarp.design/launch)
 
+- [Awesome GEO & AI Visibility](https://github.com/northbeam-dev/awesome-geo-and-ai-visibility) - Curated engineering reference for AI crawler policies (OAI-SearchBot, PerplexityBot, ClaudeBot), llms.txt templates, and technical GEO, paired with a free 10-second AI visibility & crawler checker on [CitedPulse](https://citedpulse.com)
+
 # Startups & Getting Started
 
 - [Early Adopter Marketing – How startups get their first users](https://www.kevin-indig.com/blog/early-adopter-marketing-startups-get-first-users/)
