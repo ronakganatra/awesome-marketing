@@ -323,6 +323,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [What's your Marketing Stack?](https://www.reddit.com/r/marketing/comments/55myuq/whats_your_complete_marketing_stack/)
 - [Marketing Integrations: The Challenge of Getting Your Marketing Tech Stack to Play Nice](https://cxl.com/blog/marketing-integrations/)
 - [Letter to a new Startup CMO](https://www.lenmarkidan.com/members/posts/46760-letter-to-a-new-startup-cmo)
+- [Alfred Please](https://alfredplease.app/?lang=en#library) - Open no-login library of real marketing posts and Instagram Reel transcripts with 1-click Copy LLM export, backed by a hosted Remote MCP connector (OAuth 2.1) for Claude and ChatGPT.
 
 
 # Tweets
