@@ -194,6 +194,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [SEO Community](https://seo-community.org/) - Public domain project listing resources for SEO (⭐)
 - [ahrefs SEO trends for 2021](https://ahrefs.com/blog/seo-trends/)
 - [Learning SEO](https://learningseo.io/) - Free SEO learning roadmap with tons of resources
+- [XYUtil Technical SEO & Audit Suite](https://www.xyutil.com/seo-tools/en/) - Free no-signup suite of 80+ technical SEO utilities (live meta/canonical/JSON-LD site auditor, 301 redirect tracer, Open Graph card preview, and robots/llms.txt validators)
 - [How does SEO Work?](https://learn.g2.com/how-does-seo-work) - G2 article on the basics of SEO
 - [Search Engine Land](https://searchengineland.com/)
 - [Pain-Point SEO: How to Produce SEO Content That Drives Conversions](https://growandconvert.com/content-marketing/seo-content-conversions/) (⭐)
