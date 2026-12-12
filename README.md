@@ -99,6 +99,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 
 - [Really Good Emails](https://reallygoodemails.com/) - Email inspiration for every email use case
 - [They Sent It](https://theysentit.com/) - Free archive of real marketing emails from 60,000+ brands, searchable by brand and email platform
+- [MCPMails](https://mcpmails.com/) - Programmatic physical USPS direct mail (4x6/6x9 photo postcards, letters, EDDM street drops with tracked QR pages) and bare-metal custom-domain email over MCP and HTTP x402
 
 # Design Inspiration
 
