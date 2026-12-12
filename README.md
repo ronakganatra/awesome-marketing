@@ -187,6 +187,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [How to Create a Product Content Strategy](https://www.departmentofproduct.com/blog/how-to-create-a-product-content-strategy/) (⭐)
 - [A Founder's Guide to Community](https://www.lennysnewsletter.com/p/building-community)
 - [How to Build a Product-Led Growth Strategy](https://productled.com/blog/product-led-growth-strategy-playbook/)
+- [How to Market on Reddit Without Getting Banned](https://seedtopic.com/en/guides/how-to-market-on-reddit-without-getting-banned) - Practical checklist covering subreddit rule pre-checks, flair/link/media traps, pacing, and verifying logged-out post visibility
 
 
 # SEO
