@@ -99,6 +99,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 
 - [Really Good Emails](https://reallygoodemails.com/) - Email inspiration for every email use case
 - [They Sent It](https://theysentit.com/) - Free archive of real marketing emails from 60,000+ brands, searchable by brand and email platform
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - An OAuth connector for running B2B marketing and sales from an AI agent, including market monitoring, LinkedIn scheduling, prospect scoring, and opportunity tracking.
 
 # Design Inspiration
 
