@@ -231,6 +231,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [The Elephant in the room: The myth of exponential hypergrowth](https://longform.asmartbear.com/docs/exponential-growth/)
 - [Introducing enterprise sales to a product-led growth organization](https://www.bvp.com/atlas/introducing-enterprise-sales-to-a-product-led-growth-organization)
 - [The SaaS Metrics That Matter](https://sacks.substack.com/p/the-saas-metrics-that-matter)
+- [SaaS traffic vs. revenue benchmark](https://vaneform.com/guides/saas-traffic-to-revenue-benchmark) - Compare estimated monthly visits across five revenue bands for 8,418 SaaS and indie products.
 - [How marketing sneakily affects our decision-making](https://memod.com/MrBusiness/how-does-marketing-affect-our-decision-making-629)
 - [The Product Strategy Stack](https://www.reforge.com/blog/the-product-strategy-stack)
 - [How to Master Product Virality](https://productled.com/blog/product-virality/)
