@@ -315,6 +315,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 
 
 # Tools
+- [Best IG Captions Instagram Hashtag Generator](https://bestigcaptions.com/instagram-hashtag-generator/) - Free Instagram hashtag generator for copy-and-paste hashtag sets by topic and mood.
 
 - [The 2021 Marketing Tech Stack](https://www.intercom.com/blog/the-ultimate-marketing-technology-stack) - Recommended stack from Intercom
 - [MarTech Base](http://martechbase.com/) - Resource for building stacks and seeing who's using what
