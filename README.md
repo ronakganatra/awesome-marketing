@@ -99,6 +99,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 
 - [Really Good Emails](https://reallygoodemails.com/) - Email inspiration for every email use case
 - [They Sent It](https://theysentit.com/) - Free archive of real marketing emails from 60,000+ brands, searchable by brand and email platform
+- [Email Validation LLC](https://email-validation.org/) - Check individual addresses or verify an exported CRM list before emailing contacts
 
 # Design Inspiration
 
