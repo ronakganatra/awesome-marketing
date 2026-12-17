@@ -187,6 +187,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [How to Create a Product Content Strategy](https://www.departmentofproduct.com/blog/how-to-create-a-product-content-strategy/) (⭐)
 - [A Founder's Guide to Community](https://www.lennysnewsletter.com/p/building-community)
 - [How to Build a Product-Led Growth Strategy](https://productled.com/blog/product-led-growth-strategy-playbook/)
+- [Launch Gallery](https://launchgallery.video/) - Free, hand-picked gallery of 600+ startup launch videos, filterable by tag, with a short write-up for each film
 
 
 # SEO
