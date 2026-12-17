@@ -200,6 +200,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [9 Ways to Break Through a Website Traffic Plateau](https://databox.com/website-traffic-plateau) (⭐)
 - [There Are Four Kinds of Keyword Research; Make Sure You’re Doing the Right One(s)](https://sparktoro.com/blog/there-are-four-kinds-of-keyword-research-make-sure-youre-doing-the-right-ones/)
 - [Free Backlink Sources](https://github.com/sherotree/free-backlink-sources) - Curated list of 75+ free/freemium product launch directories and backlink sources (quality tier + DR) maintained by [@sherotree](https://github.com/sherotree). Interactive version on [UWarp](https://www.uwarp.design/launch)
+- [State of AI Recommendations Index](https://llmmonster.com/index/) - Empirical benchmark of 10,128 real AI buyer-question answers and 43,696 citations across ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews showing 93.9% of cited links go to third-party domains. Open CC BY 4.0 CSV/JSON dataset on [GitHub](https://github.com/amosWeiskopf/state-of-ai-recommendations-dataset).
 
 # Startups & Getting Started
 
