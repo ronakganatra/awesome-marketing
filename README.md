@@ -323,6 +323,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [What's your Marketing Stack?](https://www.reddit.com/r/marketing/comments/55myuq/whats_your_complete_marketing_stack/)
 - [Marketing Integrations: The Challenge of Getting Your Marketing Tech Stack to Play Nice](https://cxl.com/blog/marketing-integrations/)
 - [Letter to a new Startup CMO](https://www.lenmarkidan.com/members/posts/46760-letter-to-a-new-startup-cmo)
+- [Tech Stack Detector](https://apify.com/datarelay/tech-stack-detector) - Detect the CMS, analytics, ad pixels, tag managers and other marketing tools of a list of websites, and track stack changes between runs (hosted, paid per result)
 
 
 # Tweets
