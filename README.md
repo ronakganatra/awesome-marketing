@@ -323,6 +323,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [What's your Marketing Stack?](https://www.reddit.com/r/marketing/comments/55myuq/whats_your_complete_marketing_stack/)
 - [Marketing Integrations: The Challenge of Getting Your Marketing Tech Stack to Play Nice](https://cxl.com/blog/marketing-integrations/)
 - [Letter to a new Startup CMO](https://www.lenmarkidan.com/members/posts/46760-letter-to-a-new-startup-cmo)
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams with a remote MCP server (`https://api.traxy.ai/api/v1/mcp`) for ICP prospecting and LinkedIn and email outbound
 
 
 # Tweets
