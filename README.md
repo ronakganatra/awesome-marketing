@@ -323,7 +323,7 @@ Why am I turning my bookmarks into a public repo? The problem with marketing rel
 - [What's your Marketing Stack?](https://www.reddit.com/r/marketing/comments/55myuq/whats_your_complete_marketing_stack/)
 - [Marketing Integrations: The Challenge of Getting Your Marketing Tech Stack to Play Nice](https://cxl.com/blog/marketing-integrations/)
 - [Letter to a new Startup CMO](https://www.lenmarkidan.com/members/posts/46760-letter-to-a-new-startup-cmo)
-- [Marly Studio](https://marly.studio) - AI clipper that turns Twitch, Kick and TikTok streams or MP4/MKV/MOV uploads into captioned 60fps 9:16 Shorts; free 4h/week, no signup
+- [Marly Studio](https://marly.studio) - AI clipper that turns Twitch, Kick and TikTok streams or MP4/MKV/MOV uploads into captioned 9:16 Shorts; free: 1h/week for guests or 3h/week free with Google sign-in
 
 
 # Tweets
